@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.wrangler/
+worker/bundle.mjs
+.env
+.env.*
+server/data/auth.json
+server/data/sessions.json
+server/data/messages.json
+*.log
+.DS_Store
+Thumbs.db
